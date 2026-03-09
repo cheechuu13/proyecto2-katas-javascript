@@ -1,0 +1,10 @@
+const miSuperheroeFavorito = "hulk";
+console.log(miSuperheroeFavorito);
+const numeroFavorito = 50;
+console.log(numeroFavorito);
+const altura = 5;
+console.log(altura);
+const longitud = 10;
+console.log(longitud);
+const suma = altura + longitud;
+console.log(suma);
